@@ -1,3 +1,11 @@
+## 0.1.31 — 2026-12-07
+
+### Changed
+- chore(deps): bump go.opentelemetry.io/otel/sdk to v1.47.0 (#64)
+- docs(claude): refresh CLAUDE.md from the services-registry canonical e992ee420 [skip ci]
+- docs(claude): refresh CLAUDE.md from the services-registry canonical 97c3193a9 [skip ci]
+- docs(claude): refresh CLAUDE.md from the services-registry canonical c928b1a3d [skip ci]
+
 ## 0.1.27 — 2026-10-28
 
 ### Fixed
